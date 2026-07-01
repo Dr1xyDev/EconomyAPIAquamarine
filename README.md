@@ -1,0 +1,2 @@
+# EconomyAPIAquamarine
+None
